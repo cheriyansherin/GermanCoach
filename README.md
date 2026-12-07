@@ -11,7 +11,7 @@
 | **Last session** | [2026-12-07](sessions/2026-12-07.md) |
 
 ## Weak spots
-1. **Akkusativ/Dativ articles**: einen (masc. Akk), der (fem. Dat), Relativpronomen den
+1. **Akkusativ/Dativ articles**: einen (masc. Akk) improving (3/3 on 07.12 with 2-step check); still: der Mutter (Dat), Relativpronomen den
 2. **Noun gender + plural**: always learn der/die/das + plural
 3. **Capital letters** for all nouns and names (Augsburg, Wochenende, Mann)
 4. **Partizip II spelling**: gegangen, geschaut
@@ -23,7 +23,7 @@
 - Recognises Konjunktiv II (hätte/würde)
 
 ## Next steps
-1. Week 1: Akkusativ articles + Familie & Alltag ([plan/roadmap.md](plan/roadmap.md))
+1. 08.12: vocab review + Akkusativ part 2 (der → den) + 6 Familie words
 2. Book the Goethe B1 exam date for April 2027
 3. Mini test on 04.01.2027
 
