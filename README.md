@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Goal** | Pass B1 (lives in Augsburg, Germany → likely Goethe B1 or DTZ; **exam TBD**) |
-| **Exam date** | TBD (plan assumes ~end of March 2027) |
+| **Goal** | Pass **Goethe-Zertifikat B1** (all 4 modules) |
+| **Exam date** | **April 2027** (exact date TBD, book at Goethe-Institut München or a Prüfungszentrum near Augsburg) |
 | **Current level (est.)** | **A2.2** (placement 07.12.2026: 5/9 + writing) |
 | **Daily time** | ~30 min main session + optional "quickie" (assumed; TBD) |
 | **Streak** | 1 day (07.12.2026) |
@@ -24,7 +24,7 @@
 
 ## Next steps
 1. Week 1: Akkusativ articles + Familie & Alltag ([plan/roadmap.md](plan/roadmap.md))
-2. Decide exam (Goethe B1 / DTZ / ÖSD) and date
+2. Book the Goethe B1 exam date for April 2027
 3. Mini test on 04.01.2027
 
 ## Layout

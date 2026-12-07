@@ -1,6 +1,6 @@
 # Roadmap: A2.2 → B1
 
-**Start:** 07.12.2026 at A2.2 · **Exam:** TBD (Goethe B1 or DTZ likely, Irene lives in Augsburg) · **Assumed exam window:** end of March / April 2027 · **Daily:** ~30 min, 6 new words/day
+**Start:** 07.12.2026 at A2.2 · **Exam:** Goethe-Zertifikat B1 · **Exam date:** April 2027 (exact day TBD) · **Daily:** ~30 min, 6 new words/day
 
 Each week: 1 topic, 1 grammar point, ~42 words, and one task per skill (Hören, Lesen, Schreiben, Sprechen). Friday = exam-style task. ⭐ = mini test.
 
@@ -23,4 +23,6 @@ Each week: 1 topic, 1 grammar point, ~42 words, and one task per skill (Hören, 
 | 15 | 15.03 | Mock exam 1 (full) | Connectors (obwohl, trotzdem, deshalb) | Full Modellsatz |
 | 16 ⭐ | 22.03 | Mock exam 2 + weak spots | Weak-spot drills | Full Modellsatz + final level check |
 
-_Dates shift once the exam and date are set._
+Weeks 17–18 (29.03–11.04): final mock exams + weak spots until the exam.
+
+**Goethe B1 format:** Lesen 65 min · Hören 40 min · Schreiben 60 min · Sprechen 15 min (pairs). Pass = 60% per module.
