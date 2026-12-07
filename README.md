@@ -2,26 +2,31 @@
 
 | | |
 |---|---|
-| **Goal** | Pass B1 exam (ÖIF Integrationsprüfung / Goethe / ÖSD: **TBD**) |
-| **Exam date** | TBD |
-| **Current level (est.)** | TBD (placement test pending) |
-| **Daily time** | ~30 min main session + optional "quickie" (5–10 min) |
-| **Streak** | 0 days |
-| **Words learned** | 0 (see [vocab/leitner.md](vocab/leitner.md)) |
-| **Last session** | none yet |
+| **Goal** | Pass B1 (lives in Augsburg, Germany → likely Goethe B1 or DTZ; **exam TBD**) |
+| **Exam date** | TBD (plan assumes ~end of March 2027) |
+| **Current level (est.)** | **A2.2** (placement 07.12.2026: 5/9 + writing) |
+| **Daily time** | ~30 min main session + optional "quickie" (assumed; TBD) |
+| **Streak** | 1 day (07.12.2026) |
+| **Words learned** | 6 in Box 1 (see [vocab/leitner.md](vocab/leitner.md)) |
+| **Last session** | [2026-12-07](sessions/2026-12-07.md) |
 
 ## Weak spots
-_To be filled after the placement test._
+1. **Akkusativ/Dativ articles**: einen (masc. Akk), der (fem. Dat), Relativpronomen den
+2. **Noun gender + plural**: always learn der/die/das + plural
+3. **Capital letters** for all nouns and names (Augsburg, Wochenende, Mann)
+4. **Partizip II spelling**: gegangen, geschaut
+5. **Umlauts**: glücklich, weiß
+
+## Strengths
+- Perfekt with sein/haben chosen correctly
+- weil-clause, verb at the end in dass-clause
+- Recognises Konjunktiv II (hätte/würde)
 
 ## Next steps
-1. Take the placement test: [tests/placement-2026-12-05.md](tests/placement-2026-12-05.md)
-2. Decide exam + target date
-3. Coach writes the week-by-week roadmap in [plan/roadmap.md](plan/roadmap.md)
+1. Week 1: Akkusativ articles + Familie & Alltag ([plan/roadmap.md](plan/roadmap.md))
+2. Decide exam (Goethe B1 / DTZ / ÖSD) and date
+3. Mini test on 04.01.2027
 
 ## Layout
-- `CLAUDE.md`: coaching rules
-- `curriculum/reference.md`: official B1 curriculum, exam format, word lists
-- `plan/roadmap.md`: week-by-week plan
-- `vocab/leitner.md`: spaced-repetition word boxes
-- `sessions/YYYY-MM-DD.md`: one log per session
-- `tests/`: placement and mini tests
+- `CLAUDE.md`: coaching rules · `curriculum/reference.md`: B1 sources · `plan/roadmap.md`: weekly plan
+- `vocab/leitner.md`: Leitner boxes · `sessions/`: one log per session · `tests/`: placement and mini tests

@@ -5,3 +5,9 @@ Correct → move up one box. Wrong → back to Box 1.
 
 | Word | Article | Plural | Meaning | Box | Next review |
 |---|---|---|---|---|---|
+| Tisch | der | -e | table | 1 | 08.12.2026 |
+| Kind | das | -er | child | 1 | 08.12.2026 |
+| Bruder | der | ¨- (Brüder) | brother | 1 | 08.12.2026 |
+| Wochenende | das | -n | weekend | 1 | 08.12.2026 |
+| Weihnachtsmarkt | der | ¨-e (Weihnachtsmärkte) | Christmas market | 1 | 08.12.2026 |
+| Spaziergang | der | ¨-e (Spaziergänge) | walk | 1 | 08.12.2026 |
