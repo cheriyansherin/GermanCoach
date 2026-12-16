@@ -7,7 +7,7 @@
 | **Current level (est.)** | **A2.2** (placement 07.12.2026: 5/9 + writing) |
 | **Daily time** | ~30 min main session + optional "quickie" (assumed; TBD) |
 | **Streak** | 1 day (16.12.2026; gap 08.–15.12) |
-| **Words learned** | 6 (4 in Box 1, 2 in Box 2; see [vocab/leitner.md](vocab/leitner.md)) |
+| **Words learned** | 26 (24 in Box 1, 2 in Box 2; see [vocab/leitner.md](vocab/leitner.md)) |
 | **Last session** | [2026-12-16](sessions/2026-12-16.md) (quickie) |
 
 ## Weak spots
@@ -24,7 +24,7 @@
 - Recognises Konjunktiv II (hätte/würde)
 
 ## Next steps
-1. 17.12: main session: Akkusativ der → den + Dativ verbs (helfen) + review Box 1 with plurals + 6 new words
+1. 17.12: main session: Akkusativ der → den + Dativ verbs (helfen) + review Box 1 with plurals + review 16.12 words
 2. Book the Goethe B1 exam date for April 2027
 3. Mini test on 04.01.2027
 

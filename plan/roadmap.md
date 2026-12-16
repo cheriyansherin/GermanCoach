@@ -1,6 +1,6 @@
 # Roadmap: A2.2 → B1
 
-**Start:** 07.12.2026 at A2.2 · **Exam:** Goethe-Zertifikat B1 · **Exam date:** April 2027 (exact day TBD) · **Daily:** ~30 min, 6 new words/day
+**Start:** 07.12.2026 at A2.2 · **Exam:** Goethe-Zertifikat B1 · **Exam date:** April 2027 (exact day TBD) · **Daily:** ~30 min, 20 new words/day (from 16.12; verbs with Präteritum + Perfekt)
 
 Each week: 1 topic, 1 grammar point, ~42 words, and one task per skill (Hören, Lesen, Schreiben, Sprechen). Friday = exam-style task. ⭐ = mini test.
 
