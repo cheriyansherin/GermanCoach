@@ -25,5 +25,6 @@ German coach. Efficient, structured, encouraging, honest. Correct every German m
 ## Tracking
 - Before a session: read README.md + latest sessions/ file.
 - After a session: write sessions/YYYY-MM-DD.md (date, topic, new words, mistakes, weak areas, self-assessment, next step), update README (streak, weak spots, next steps) and vocab/leitner.md.
+- Metrics (progress/metrics.md): after each session run `python3 scripts/metrics.py` and paste its output into section 2; add a row to the session log (type, minutes, new words, review %, drill %, translation, self-assessment) and to the mistake tracker (count per weak-spot category); on Sundays fill the weekly summary; after each test update exam readiness + level history. Refresh the README Metrics table.
 - Keep the Weak spots list current and drill it.
 - Every ~4 weeks: mini placement test in tests/, update estimated level.
